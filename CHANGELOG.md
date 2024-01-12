@@ -5,3 +5,4 @@
 - 2024-01-08: bump dependency versions
 - 2024-01-10: add collection config
 - 2024-01-11: improve error handling in deploy script
+- 2024-01-12: fix royalty calculation
