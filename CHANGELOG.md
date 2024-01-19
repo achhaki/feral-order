@@ -10,3 +10,4 @@
 - 2024-01-15: clean up unused imports
 - 2024-01-16: update contract compiler
 - 2024-01-19: bump dependency versions
+- 2024-01-19: reduce contract size
